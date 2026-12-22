@@ -1,4 +1,5 @@
+ hi I’m stupid and 18 
 
- hello I’m stupid and 18 
- I study film and play video games
+I study film and play video games
+
  talk to me I’m kind 
